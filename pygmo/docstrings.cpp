@@ -1563,15 +1563,16 @@ The pseudo code of our generalized version is:
 
    > Select a pygmo population
    > Select a UDA
-   > Store best individual
+   > i = 0
    > while i < stop_criteria
+   > > Save the current population
    > > Perturb the population in a selected neighbourhood
    > > Evolve the population using the algorithm
-   > > if the best individual is improved
-   > > > increment i
-   > > > update best individual
-   > > else
+   > > if the best individual improves on the saved population's best
    > > > i = 0
+   > > else
+   > > > restore the saved population
+   > > > increment i
 
 :class:`pygmo.mbh` is a user-defined algorithm (UDA) that can be used to construct :class:`pygmo.algorithm` objects.
 
