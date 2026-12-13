@@ -195,15 +195,15 @@ Verifying the installation
 --------------------------
 
 You can verify that pygmo was successfully compiled and
-installed by running the test suite. From a
-Python session, run the following commands:
+installed by running the test suite. Open a terminal outside the source
+tree so that Python imports the installed package. With the environment
+where you installed pygmo active, run:
 
-.. code-block:: python
+.. code-block:: console
 
-   >>> import pygmo
-   >>> pygmo.test.run_test_suite()
+   $ python -c "import pygmo; pygmo.test.run_test_suite()"
 
-If these commands execute without any error, then
+If this command executes without any error, then
 your pygmo installation is ready for use.
 
 Building the documentation
